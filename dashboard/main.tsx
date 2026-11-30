@@ -14,7 +14,7 @@ const tabs = ["Code Changes", "Code Files", "Settings"] as const;
 type Tab = (typeof tabs)[number];
 const tabHashes: Record<Tab, string> = { "Code Changes": "#changes", "Code Files": "#files", Settings: "#settings" };
 function tabFromUrl(): Tab {
-  if (location.hash === "#settings/usage" || location.hash === "#usage") return "Settings";
+  if (location.hash.startsWith("#settings/") || location.hash === "#usage") return "Settings";
   return tabs.find(tab => tabHashes[tab] === location.hash) ?? "Code Changes";
 }
 function App() {
@@ -63,9 +63,9 @@ function App() {
     <div className="app features-active">
       <header>
         <div className="header-identity">
-        <a className="brand" href="/" aria-label="OneMinute Analyze home">
+        <a className="brand" href="/" aria-label="OneMinute Analyzer home">
           <LogoMark className="brand-mark" />
-          <b>OneMinute Analyze</b>
+          <b>OneMinute Analyzer</b>
         </a>
         <span className="header-divider" />
         <Folder size={15} />

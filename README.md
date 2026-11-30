@@ -1,20 +1,40 @@
-# OneMinute Analyzer
+<div align="center">
+  <a href="https://www.oneminutestack.com/">
+    <img src="https://www.oneminutestack.com/brand-bolt.svg" alt="OneMinute Stack logo" width="56" height="80">
+  </a>
 
-**AI writes your code. Now understand what it actually wrote.**
+  <h1>OneMinute Analyzer</h1>
 
-A free, open-source developer tool for Codex and Claude Code.
+  <p><strong>AI writes your code. Now understand what it actually wrote.</strong></p>
+  <p>A free, open-source developer tool for Codex and Claude Code.</p>
 
-Stop blindly accepting AI-generated code. Understand changes visually, ask questions about any line of code, track your project's token consumption, and give your AI agents a deeper understanding of your codebase.
+  <p>
+    <a href="https://www.npmjs.com/package/oneminute-analyzer"><img src="https://img.shields.io/npm/v/oneminute-analyzer?style=flat-square&amp;color=10b981" alt="npm version"></a>
+    <a href="https://github.com/One-Minute-Stack/OneMinute-Analyzer/stargazers"><img src="https://img.shields.io/github/stars/One-Minute-Stack/OneMinute-Analyzer?style=flat-square&amp;color=10b981" alt="GitHub stars"></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-10b981?style=flat-square" alt="MIT license"></a>
+    <a href="#getting-started"><img src="https://img.shields.io/badge/Codex-supported-18181b?style=flat-square" alt="Codex supported"></a>
+    <a href="#getting-started"><img src="https://img.shields.io/badge/Claude_Code-supported-d97757?style=flat-square&amp;logo=claude&amp;logoColor=white" alt="Claude Code supported"></a>
+    <a href="#your-code-your-control"><img src="https://img.shields.io/badge/local--first-10b981?style=flat-square" alt="Local-first"></a>
+  </p>
 
-> **Lightweight on your AI usage.** OneMinute Analyzer uses cost-efficient AI models and optimized code context to keep token consumption minimal. It works with your existing supported AI subscription without requiring an additional OneMinute Analyzer Subscription.
+  <p>Understand changes visually, ask questions about any line of code, track your project's token consumption, and give your AI agents a deeper understanding of your codebase.</p>
 
-## Get started in one command
+  <p>
+    <a href="setup.readme">Setup guide</a> ·
+    <a href="#what-can-you-do">Features</a> ·
+    <a href="https://www.oneminutestack.com/">Website</a>
+  </p>
+</div>
+
+Open a terminal in your project and run:
 
 ```bash
 npx oneminute-analyzer init
 ```
 
-Run this inside your project and continue coding with your favorite AI agent.
+![Visual explanation of application behavior before and after an AI coding request](assets/1.gif)
+
+> **Lightweight on your AI usage.** OneMinute Analyzer uses cost-efficient AI models and optimized code context to keep token consumption minimal. It works with your existing supported AI subscription without requiring an additional OneMinute Analyzer Subscription.
 
 ## Why OneMinute Analyzer?
 
@@ -31,8 +51,6 @@ We built OneMinute Analyzer to change that.
 See how your application worked before an AI coding request and what changed afterward.
 
 Instead of reading a massive diff, explore a simple visual explanation of the changes.
-
-![Visual explanation of application behavior before and after an AI coding request](assets/1.gif)
 
 ### Select any code. Ask anything.
 
@@ -102,7 +120,7 @@ Native project analysis currently focuses on JavaScript and TypeScript.
 
 ## Documentation
 
-Explore the documentation for installation requirements, configuration, supported agent versions, privacy, and technical details.
+Read the [setup guide](setup.readme) for installation requirements, account connection, agent approvals, and troubleshooting.
 
 ## Support the project
 

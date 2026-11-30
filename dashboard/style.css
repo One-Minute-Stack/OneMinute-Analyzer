@@ -330,10 +330,12 @@ textarea:focus-visible {
 .header-github-tooltip::after{content:"";position:absolute;right:10px;top:100%;border:4px solid transparent;border-top-color:#374151}
 .header-github:hover .header-github-tooltip,.header-github:focus-visible .header-github-tooltip{opacity:1;visibility:visible}
 
-/* Align the request sidebar with the brand divider at desktop widths. */
+/* Share the header divider position across all desktop sidebars. */
 @media (min-width: 1201px) {
   .app.features-active { --request-sidebar-width: 244px; }
   .header-identity .brand { width: calc(var(--request-sidebar-width) - 44px); }
+  .app .cf-workspace { --cf-sidebar-width: var(--request-sidebar-width); }
+  .app .settings-page { grid-template-columns: var(--request-sidebar-width) minmax(0, 1fr); }
   .app .cc-layout { grid-template-columns: var(--request-sidebar-width) minmax(0, 1fr); }
   .app .cc-chat-open .cc-layout { grid-template-columns: var(--request-sidebar-width) minmax(0, 1fr) 294px; }
 }

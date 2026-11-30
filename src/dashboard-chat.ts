@@ -84,7 +84,7 @@ export class DashboardChat {
    const selected=input.nodes.map(id=>{const choice=choices.find((c:any)=>c.id===id);if(!choice)throw Error('A selected node is unavailable.');return choice;});
    const followup=continuity(input.question,state.messages);
    const query=[input.question,...(selected.length?[]:followup.filter(m=>m.role==='user').map(m=>m.content))].join(' ');
-   let codeContext:unknown;
+   let codeContext:{selectedCode:Awaited<ReturnType<typeof questionContext>>}|undefined;
    if(input.code){
     const code=input.code;
     const file=[...task.net.files,...task.transitions.map(t=>({...t.diff,status:t.diff.diffStatus}))].find(f=>f.path===code.file&&f.previousRevisionId===code.previousRevisionId&&f.currentRevisionId===code.currentRevisionId);
@@ -129,7 +129,7 @@ export class DashboardChat {
    try{
     const historical=/\b(before|previously|original|at the time)\b/i.test(input.question);
     const retrieved=historical&&!task.net.beforeSnapshotId?null:await retrieveChatEvidence(this.root,query,
-     input.code?[input.code.file]:[...byFile.keys()],historical?task.net.beforeSnapshotId??undefined:undefined);
+     input.code?[input.code.file]:[...byFile.keys()],historical?task.net.beforeSnapshotId??undefined:undefined,codeContext?.selectedCode);
     if(retrieved?.length)candidates.splice(codeContext?1:0,0,...retrieved);
    }catch{/* Captured evidence remains usable when the project index is unavailable. */}
    const asksIntent=/\b(original|intent|asked|requested|prompt)\b/i.test(input.question);

@@ -15,6 +15,7 @@
   "files": [
     "dist",
     "README.md",
+    "setup.readme",
     "LICENSE",
     "third-party/project-engine",
     ".agents/skills/oma-project-intelligence/SKILL.md"
