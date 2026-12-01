@@ -1,6 +1,6 @@
 {
   "name": "oneminute-analyzer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Understand what AI builds, explore code changes visually, and track your project's token consumption.",
   "type": "module",
   "bin": {
@@ -17,6 +17,7 @@
     "README.md",
     "setup.readme",
     "LICENSE",
+    "assets",
     "third-party/project-engine",
     ".agents/skills/oma-project-intelligence/SKILL.md"
   ],
